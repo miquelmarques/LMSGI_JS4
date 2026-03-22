@@ -1,0 +1,33 @@
+﻿Examen pràctic RA3 - JavaScript bàsic i DOM
+Duració aproximada: 2 hores
+Puntuació total: 10 punts
+
+Instruccions:
+Completa els exercicis següents treballant sobre els fitxers del projecte. L'objectiu és demostrar domini de la sintaxi bàsica de JavaScript i la manipulació del DOM.
+
+1. Connectar script.js i completar els esdeveniments onclick (2 punts)
+- Afegeix la connexió de script.js a index.html.
+- Afegeix els atributs onclick als botons indicats perquè cridin les funcions del JavaScript.
+
+2. Mostrar un missatge amb innerHTML o textContent (2 punts)
+- A la funció mostrarMissatge(), completa el codi per mostrar un missatge al div de resultat.
+- Fes servir una variable declarada amb let.
+
+3. Crear i afegir elements amb createElement (2 punts)
+- A la funció afegirElement(), crea un nou <li> i afegeix-lo a la llista.
+- Assigna el text de l'element nou abans d'afegir-lo.
+
+4. Llegir inputs i mostrar dades (2 punts)
+- A la funció mostrarDades(), llegeix el nom i l'edat.
+- Declara una constant amb el text final i mostra'l a la zona de resultat.
+
+5. Canviar contingut/estil o netejar el DOM (2 punts)
+- A la funció canviarColor(), canvia el color del títol o del resultat segons l'input.
+- A la funció netejarZona(), neteja el resultat i buida la llista.
+
+Material que es valorarà:
+- ús correcte de let i const
+- manipulació del DOM
+- ús d'innerHTML o textContent
+- creació d'elements amb createElement
+- ordre i claredat del codi

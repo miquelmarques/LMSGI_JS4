@@ -1,0 +1,57 @@
+﻿<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Examen RA3 - JavaScript bàsic i DOM</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="contenidor">
+    <h1 id="titol">Examen pràctic RA3</h1>
+    <p id="descripcio">Exercicis bàsics de JavaScript i manipulació del DOM. Llegeix cada enunciat i completa el codi.</p>
+
+    <section class="bloc">
+      <h2>Zona d'entrada</h2>
+      <div class="fila">
+        <label for="nom">Nom:</label>
+        <input type="text" id="nom" placeholder="Escriu el teu nom" />
+      </div>
+      <div class="fila">
+        <label for="edat">Edat:</label>
+        <input type="number" id="edat" placeholder="Edat" />
+      </div>
+      <div class="fila">
+        <label for="color">Color preferit:</label>
+        <input type="text" id="color" placeholder="Ex: blau" />
+      </div>
+    </section>
+
+    <section class="bloc">
+      <h2>Resultats</h2>
+      <div id="resultat" class="resultat">
+        <!-- Aquí es mostraran missatges i resultats -->
+      </div>
+      <ul id="llista" class="llista">
+        <!-- Llista buida per afegir elements -->
+      </ul>
+    </section>
+
+    <section class="bloc">
+      <h2>Accions</h2>
+      <div class="botons">
+        <button id="btnMissatge" onclick="mostrarMissatge()">Mostrar missatge</button>
+        <button id="btnAfegir" onclick="afegirElement()">Afegir element</button>
+        <button id="btnColor" onclick="canviarColor()">Canviar color</button>
+        <button id="btnDades" onclick="mostrarDades()">Mostrar dades</button>
+        <button id="btnNeteja" onclick="netejarZona()">Netejar zona</button>
+      </div>
+      <!-- TODO: Afegeix els atributs onclick que falten segons l'enunciat. -->
+    </section>
+  </main>
+  <script src="script.js"></script>
+  <!-- TODO: Connecta script.js aquí (part de l'examen). -->
+</body>
+</html>
+
+
